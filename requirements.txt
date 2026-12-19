@@ -1,0 +1,7 @@
+Flask>=3.0,<4
+Flask-SocketIO>=5.3,<6
+requests>=2.31,<3
+# Use the upstream source that actually contains iqoptionapi.stable_api
+iqoptionapi @ git+https://github.com/iqoptionapi/iqoptionapi.git@7.1.1
+websocket-client>=1.5,<2
+simple-websocket>=1.0,<2

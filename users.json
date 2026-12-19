@@ -1,0 +1,14 @@
+{
+  "admin": {
+    "hash": "scrypt:32768:8:1$GSSuwk3UBGAOPpwf$d2361bb4261bc1bcbf7637014631d7cf516ed1128b23071a67877da8b05d78dd7ffb4f595b6bea2841da5e5bc4cc35f88c85f76b1cb8448480ba828d651e1484",
+    "role": "admin",
+    "vip": true,
+    "expire": ""
+  },
+  "member": {
+    "hash": "scrypt:32768:8:1$4GTTYL0mufsJPPfn$fa3cc2467d6ee3215b550099836ef6aa9d2ee08c5374fb2ca57ad7d8a3cf89d39b2d32207658a93d66993665db559b7477d0a40aff3a1deace1f80771c619801",
+    "role": "user",
+    "vip": false,
+    "expire": "2026-12-20"
+  }
+}
